@@ -345,10 +345,8 @@ function showOnPage(recipes, country, filter = Filter.All) {
     let targetHtml = '';
     
     let index = 1;
-    console.log(index);
     recipes.forEach((value) => {
         const isSaved = savings.get(Number(value.id)) || savings.get(String(value.id));
-        console.log(isSaved);
         if (country === Country.Saved && !isSaved)
             return;
 
