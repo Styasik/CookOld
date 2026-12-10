@@ -344,7 +344,8 @@ function loadGoods() {
 function showOnPage(recipes, country, filter = Filter.All) {
     let targetHtml = '';
     
-    let index = 1
+    let index = 1;
+    console.log(isSaved);
     recipes.forEach((value) => {
         const isSaved = savings.get(Number(value.id)) || savings.get(String(value.id));
         console.log(isSaved);
