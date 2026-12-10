@@ -1,0 +1,332 @@
+img {
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.draggable {
+    position: absolute;
+    user-select: none;
+    box-sizing: border-box;
+}
+
+.draggable img {
+    transition: scale 100ms ease;
+}
+    
+.draggable.is-dragging img{
+    scale: 1.12;
+}
+
+.bowl {
+    transition: scale 100ms ease;
+}
+
+.bowl.is-dragging {
+    scale: 1.12;
+}
+
+.interact-button {
+    position: absolute;
+    font-size: 2vw;
+    padding: 0.5vw 1vw;
+    top: -3vw;
+    left: 50%;
+    translate: -50% -50%;
+    border: solid 0.1vw;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10%;
+    display: none;
+
+    animation: popup 0.25s ease-out forwards;
+}
+
+@keyframes popup {
+    0% {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    70% {
+        opacity: 1;
+        scale: 1.1;
+    }
+
+    100% {
+        opacity: 1;
+        scale: 1;
+    }
+}
+.kitchen {
+    position: relative;
+    margin: 0 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel {
+    position: absolute;
+    z-index: 100;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.start-animation-button,
+.try-button {
+    position: absolute;
+    z-index: 101;
+    bottom: 75%;
+    right: 0;
+
+    font-weight: 800;
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: background-color 0.15s;
+}
+
+.try-button:hover {
+    background-color: rgb(214, 192, 165);
+}
+
+.start-animation-button {
+    padding: 10px 0;
+    width: 130px;
+    background-color: rgb(169, 111, 79);
+    color: rgb(255, 248, 237);
+}
+
+.start-animation-button:hover {
+    background-color: rgb(141, 91, 64);
+}
+
+.try-button {
+    right: 150px;
+    padding: 10px 20px;
+    background-color: rgb(230, 213, 191);
+    color: rgb(89, 70, 56);
+}
+
+.oven {
+    position: relative;
+    z-index: 1;
+
+    background-image: url("../img/oven.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    align-self: center;
+
+    width: 20%;
+    aspect-ratio: 1 / 1;
+}
+
+.pan-steam,
+.boil-steam {
+    position: absolute;
+    z-index: 3;
+    width: 5vw;
+    top: -40%;
+    left: 42.5%;
+
+    opacity: 0;
+}
+
+.boil-steam {
+    left: 52.5%;
+}
+
+.table {
+    position: relative;
+    z-index: 1;
+
+    background-image: url("../img/table.png");
+    background-repeat: repeat;
+    background-size: 40vw;
+
+    padding-bottom: 50vw;
+    border-radius: 10px;
+}
+
+.showcase {
+    position: relative;
+    z-index: 2;
+}
+
+.particles-container {
+    position: absolute;
+    
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    translate: 50% 50%;
+
+    z-index: 1000;
+    overflow: visible;
+}
+
+.particle {
+    position: absolute;
+    border-radius: 50%;
+
+    width: 1vw;
+    aspect-ratio: 1 / 1;
+}
+
+.pan,
+.boil {
+    position: absolute;
+    z-index: 2;
+}
+
+.pan {
+    background-image: url('../img/pan.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+    width: 60%;
+    aspect-ratio: 1 / 1.1;
+    left: -10%;
+}
+
+.boil {
+    background-image: url('../img/boil-1.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+    width: 50%;
+    aspect-ratio: 1 / 1;
+    right: 0;
+}
+
+.knife,
+.cutting-board,
+.bowl,
+.plate,
+.carrot,
+.tomato,
+.cucumber,
+.egg,
+.potato,
+.bacon,
+.steak,
+.chicken {
+    position: absolute;
+
+    top: 20%;
+    left: 50%;
+
+    translate: -50% -50%;
+    animation: topAppearence 1s ease-out;
+}
+
+@keyframes topAppearence {
+    from {transform: translate(0, 20vw);}
+}
+
+.knife {
+    width: 8%;
+    z-index: 1;
+
+    transform: translate(-30vw, 0);
+}
+
+.knife-image {
+    width: 100%;
+}
+
+.cutting-board {
+    background-image: url("../img/cutting-board.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+    width: 20%;
+    aspect-ratio: 1 / 1;
+}
+
+.bowl {
+    background-image: url("../img/bowl.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+    width: 15%;
+    aspect-ratio: 1 / 1;
+    transform: translate(0, 15vw);
+}
+
+.plate {
+    width: 20%;
+    border-radius: 50%;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.plate:nth-child(1 of .plate)
+{
+    transform: translate(30vw);
+}
+
+.plate:nth-child(2 of .plate) {
+    transform: translate(30vw, 20vw);
+}
+
+.plate:nth-child(3 of .plate) {
+    transform: translate(-30vw, 20vw);
+}
+
+.carrot {
+    width: 8vw;
+    transform: translate(30vw, -5vw);
+}
+
+.tomato {
+    width: 8vw;
+    transform: translate(30vw);
+}
+
+.cucumber {
+    width: 8vw;
+    transform: translate(35vw, 0);
+}
+
+.bacon {
+    width: 4vw;
+    transform: translate(32vw, 13vw);
+}
+
+.steak {
+    width: 5vw;
+    transform: translate(30vw, 18vw);
+}
+
+.chicken {
+    width: 5vw;
+    transform: translate(29vw, 22vw);
+}
+
+.egg {
+    width: 4vw;
+    transform: translate(-30vw, 20vw);
+}
+
+.potato {
+    width: 4vw;
+    transform: translate(-30vw, 15vw);
+}
+.eggshell {
+    position: absolute;
+    width: 150%;
+    opacity: 0;
+}
+
+.good-image {
+    position: absolute;
+    width: 4vw;
+}
+
+.inside {
+    top: 45%;
+    left: 50%;
+    translate: -50% -50%;
+}

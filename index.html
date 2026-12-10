@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookOld</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/kitchen.css">
+</head>
+
+<body>
+    <header>
+        <button class="menu-toggle">
+            ☰
+        </button>
+        <nav class="navigation">
+            <a class="nav-list-item" href="index.html">Home</a>
+            <a class="nav-list-item" href="country.html" onclick="selectCountry(Country.Italy)">Italy</a>
+            <a class="nav-list-item" href="country.html" onclick="selectCountry(Country.France)">France</a>
+            <a class="nav-list-item" href="country.html" onclick="selectCountry(Country.Japan)">Japan</a>
+            <a class="nav-list-item" href="country.html" onclick="selectCountry(Country.Ukraine)">Ukraine</a>
+            <a class="nav-list-item" href="country.html" onclick="selectCountry(Country.Saved)">Saved</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>
+            <span style="color: rgb(153, 131, 93);">Cook</span><span style="color:grey">Old</span>
+        </h1>
+
+        <div class="kitchen">
+
+            <button class="start-animation-button">
+                Start Animation
+            </button>
+            <button class="try-button">
+                Try
+            </button>
+
+            <div class="panel">
+            </div>
+
+            <div class="oven">
+                <div class="pan interact">
+                    <p class="interact-button">E</p>
+                </div>
+                <div class="boil interact">
+                    <p class="interact-button">E</p>
+                </div>
+            </div>
+
+            <div class="showcase">
+
+            </div>
+
+            <div class="table">
+                <div class="cutting-board">
+                </div>
+
+                <div class="bowl draggable js-bowl interact">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <img src="img/plate.png" class="plate">
+                <img src="img/plate.png" class="plate">
+                <img src="img/plate.png" class="plate">
+
+                <div class="carrot draggable cuttable interact puttable" data-particles-color="orange" data-cut-pieces="10">
+                    <img src="img/carrot-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="cucumber draggable cuttable interact puttable" data-particles-color="green" data-cut-pieces="10">
+                    <img src="img/cucumber-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="tomato draggable cuttable interact puttable" data-particles-color="red" data-cut-pieces="10">
+                    <img src="img/tomato-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="steak draggable cuttable fryable interact puttable" data-particles-color="red" data-cut-pieces="4">
+                    <img src="img/steak-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="chicken draggable cuttable fryable interact puttable" data-particles-color="pink" data-cut-pieces="4">
+                    <img src="img/chicken-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="bacon draggable fryable puttable">
+                    <img src="img/bacon.png" class="good-image">
+                </div>
+
+                <div class="egg draggable cuttable interact fryable puttable" data-particles-color="white" data-cut-pieces="1">
+                    <img src="img/egg-1.png" class="good-image">
+                    <img src="img/eggshell.png" class="eggshell">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="potato draggable cuttable fryable interact puttable" data-particles-color="orange" data-cut-pieces="4">
+                    <img src="img/potato-1.png" class="good-image">
+                    <p class="interact-button">E</p>
+                </div>
+
+                <div class="knife draggable">
+                    <img src="img/knife.png" class="knife-image">
+                    <div class="particles-container">
+                    </div>
+                </div>
+
+                <img src="img/steam.png" class="pan-steam">
+                <img src="img/steam.png" class="boil-steam">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li class="footer-list-item"><a href="aboutme.html">About me</a></li>
+            <li class="footer-list-item"><a href="report.html">Report an Error</a></li>
+        </ul>
+    </footer>
+
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/enums.js"></script>
+    <script src="scripts/kitchenAnimation.js"></script>
+    <script src="scripts/kitchenTry.js"></script>
+</body>
+
+</html>

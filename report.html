@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/report.css">
+    <title>Report an Error</title>
+</head>
+
+<body>
+    <header>
+        <button class="menu-toggle">☰</button>
+
+        <nav class="navigation">
+            <a class="nav-list-item" href="index.html">Home</a>
+            <a class="nav-list-item" href="aboutme.html">About me</a>
+            <a class="nav-list-item" href="report.html">Report an Error</a>
+        </nav>
+    </header>
+
+    <main class="report-page">
+
+        <h1>Report an Error</h1>
+
+        <p class="report-intro">
+            Found something that doesn't work correctly? Let us know!
+        </p>
+
+        <div class="report-container">
+            <div class="form-group">
+                <label for="error-page">
+                    Where did it happen?
+                </label>
+
+                <select id="error-page">
+                    <option>Select a page</option>
+
+                    <option>Home page</option>
+                    <option>Recipe page</option>
+                    <option>Kitchen</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+
+            <div class="form-group">
+                <label for="error-type">
+                    Error category
+                </label>
+
+                <select id="error-type">
+                    <option>Select a category</option>
+
+                    <option>Broken image</option>
+                    <option>Incorrect information</option>
+                    <option>Button doesn't work</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="error-description">Describe the problem</label>
+
+                <textarea id="error-description" placeholder="Tell us what happened..." rows="6"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Your email</label>
+
+                <input type="email" id="email" placeholder="example@email.com">
+            </div>
+
+
+            <button type="submit" class="report-button">Submit Report</button>
+        </div>
+
+        <p class="report-thanks">
+            Thank you for helping us make CookOld better!
+        </p>
+    </main>
+
+    <script src="scripts/main.js"></script>
+
+</body>
+
+</html>

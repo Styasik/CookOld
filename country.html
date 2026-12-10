@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country</title>
+
+    <link rel="stylesheet" href="css/country.css">
+</head>
+
+<body>
+    <div class="side-bar">
+        <div class="logo-container">
+            <a href="index.html">Home</a>
+        </div>
+        <div class="filters-container">
+            <button class='js-default-filter' style="color:rgb(185, 184, 162)" onclick="changeFilter(event, Filter.All)">Filter:</button>
+            <button onclick="changeFilter(event, Filter.Breakfast)">Breakfast</button>
+            <button onclick="changeFilter(event, Filter.Lunch)">Lunch</button>
+            <button onclick="changeFilter(event, Filter.Dinner)">Dinner</button>
+            <!-- <button onclick="changeFilter(event, Filter.Dessert)">Dessert</button> -->
+            <button onclick="changeFilter(event, Filter.Snack)">Snack</button>
+            <button onclick="changeFilter(event, Filter.Christmas)">Christmas</button>
+            <button onclick="changeFilter(event, Filter.StudentsFriendly)"">Students friendly</button>
+        </div>
+    </div>
+
+    <h1 class=" header-title"></h1>
+
+
+                <div class="table-container">
+                    <div class="chair-container">
+                        <img class="chair" src="img/chair.png">
+                        <img class="chair" src="img/chair.png">
+                        <img class="chair" src="img/chair.png">
+                        <img class="chair" src="img/chair.png">
+                        <img class="chair" src="img/chair.png">
+                        <img class="chair" src="img/chair.png">
+                    </div>
+
+                    <!-- creativny bod -->
+                    <img src="img/snowman.png" class="snowman">
+
+                    <div class="table">
+                        <div class="recipes-container">
+                        </div>
+
+                        <div class="recipe-info">
+                            <div class="ingredients">
+                                <p class="ingredients-title">Ingredients (2 servings)</p>
+                                <div class="recipe-ingredients"></div>
+                            </div>
+
+                            <div class="movements">
+                                <p class="movements-title">Preparation</p>
+                                <div class="recipe-movements"></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <script src="scripts/ingredients.js"></script>
+                <script src="scripts/enums.js"></script>
+                <script src="scripts/goods.js"></script>
+                <script src="scripts/country.js"></script>
+
+</body>
+
+</html>
