@@ -44,7 +44,7 @@ const friedChichenAnimation = [
 
     {
         element: 'cucumber',
-        srcMany: '../img/cucumber-2.png',
+        srcMany: 'img/cucumber-2.png',
         count: 10,
         duration: 0
     },
@@ -70,7 +70,7 @@ const friedChichenAnimation = [
     },
     {
         element: 'chicken .good-image',
-        src: '../img/fried-chicken-1.png'
+        src: 'img/fried-chicken-1.png'
     },
     {
         element: 'pan-steam',
@@ -106,7 +106,7 @@ const friedSteakAnimation = [
     },
     {
         element: 'potato .good-image',
-        src: '../img/fried-potato-1.png'
+        src: 'img/fried-potato-1.png'
     },
     {
         element: 'pan-steam',
@@ -134,7 +134,7 @@ const friedSteakAnimation = [
     },
     {
         element: 'steak .good-image',
-        src: '../img/fried-steak-1.png'
+        src: 'img/fried-steak-1.png'
     },
     {
         element: 'pan-steam',
@@ -173,7 +173,7 @@ const saladAnimation = [
 
     {
         element: 'tomato',
-        srcMany: '../img/tomato-2.png',
+        srcMany: 'img/tomato-2.png',
         count: 10,
         duration: 0
     },
@@ -199,7 +199,7 @@ const saladAnimation = [
 
     {
         element: 'cucumber',
-        srcMany: '../img/cucumber-2.png',
+        srcMany: 'img/cucumber-2.png',
         count: 10,
         duration: 0
     },
@@ -225,7 +225,7 @@ const saladAnimation = [
 
     {
         element: 'carrot',
-        srcMany: '../img/carrot-2.png',
+        srcMany: 'img/carrot-2.png',
         count: 10,
         duration: 0
     },
@@ -262,7 +262,7 @@ const friedEggAnimation = [
 
     {
         element: 'egg .good-image',
-        src: '../img/egg-2.png',
+        src: 'img/egg-2.png',
         duration: 0
     },
     {
@@ -297,7 +297,7 @@ const friedEggAnimation = [
     },
     {
         element: 'egg .good-image',
-        src: '../img/fried-egg-2.png'
+        src: 'img/fried-egg-2.png'
     },
     {
         element: 'pan-steam',
@@ -330,7 +330,7 @@ const friedEggAnimation = [
     },
     {
         element: 'bacon img',
-        src: '../img/fried-bacon.png'
+        src: 'img/fried-bacon.png'
     },
     {
         delay: 500

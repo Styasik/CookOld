@@ -196,7 +196,6 @@ let recipesList = [
     new Good(149, Country.Ukraine, "Ris z Ovоchamy.jpg", "Ris z Ovochamy — Rice with Mixed Vegetables", Difficulty.Easy, Filter.StudentsFriendly, 30),
 ];
 
-
 const savedSavings = localStorage.getItem("savings");
 
 let savings = savedSavings !== null ?
