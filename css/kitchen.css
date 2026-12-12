@@ -36,6 +36,7 @@ img {
     background-color: rgba(255, 255, 255, 0.8);
     border-radius: 10%;
     display: none;
+    user-select: none;
 
     animation: popup 0.25s ease-out forwards;
 }

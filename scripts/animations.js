@@ -178,6 +178,9 @@ const saladAnimation = [
         duration: 0
     },
     {
+        delay: 100
+    },
+    {
         element: 'tomato',
         transform: `translate(${bowl_position})`,
         duration: 1000
@@ -204,6 +207,9 @@ const saladAnimation = [
         duration: 0
     },
     {
+        delay: 100
+    },
+    {
         element: 'cucumber',
         transform: `translate(${bowl_position})`,
         duration: 1000
@@ -228,6 +234,9 @@ const saladAnimation = [
         srcMany: 'img/carrot-2.png',
         count: 10,
         duration: 0
+    },
+    {
+        delay: 100
     },
     {
         element: 'carrot',
